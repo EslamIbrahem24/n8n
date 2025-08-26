@@ -1,0 +1,108 @@
+# Unity Project Settings for Eslam Idea VR Project
+# Meta Quest 3 Optimization Settings
+
+## Graphics Settings
+- Render Pipeline: Universal Render Pipeline (URP)
+- Target Frame Rate: 90 FPS
+- VSync: Disabled
+- Anti-aliasing: FXAA
+- Shadow Resolution: Medium
+- Shadow Distance: 50
+- Texture Quality: Full Res
+- Anisotropic Textures: Per Texture
+
+## Quality Settings
+- Quality Level: Medium (Quest 3 optimized)
+- Pixel Light Count: 4
+- Texture Quality: Full Res
+- Anisotropic Textures: Per Texture
+- Soft Particles: Enabled
+- Realtime Reflection Probes: Disabled
+- Billboards Face Camera Position: Enabled
+- Shadow Resolution: Medium
+- Shadow Projection: Close Fit
+- Shadow Distance: 50
+- Shadow Cascades: 2
+- Shadow Near Plane Offset: 3
+- Shadow Normal Bias: 1
+- Shadow Depth Bias: 1
+
+## XR Settings
+- Virtual Reality Supported: Enabled
+- VR SDKs: Oculus
+- Depth Submission Mode: 24-bit depth
+- Render Mode: Multi-pass
+- Single Pass Instanced Rendering: Disabled
+- Multiview Rendering: Enabled
+- Occlusion Mesh: Enabled
+- Dash Support: Enabled
+- Low Overhead Mode: Enabled
+- Optimize Buffer Discards: Enabled
+- VRR Mode: Disabled
+
+## Android Settings
+- Target Architectures: ARM64
+- Minimum API Level: 24 (Android 7.0)
+- Target API Level: 33 (Android 13)
+- Scripting Backend: IL2CPP
+- Target Architectures: ARM64
+- Graphics APIs: OpenGLES3
+- Multithreaded Rendering: Enabled
+- Static Batching: Enabled
+- Dynamic Batching: Enabled
+- GPU Skinning: Enabled
+- Graphics Jobs: Disabled
+- Job System: Enabled
+
+## Audio Settings
+- Sample Rate: 48000
+- DSP Buffer Size: Best Performance
+- Virtual Voices: 32
+- Real Voices: 32
+- Spatializer Plugin: Oculus Spatializer
+- Ambisonic Rendering: Disabled
+
+## Physics Settings
+- Default Solver Iterations: 6
+- Default Solver Velocity Iterations: 1
+- Default Max Angular Speed: 7
+- Default Max Depenetration Velocity: 10
+- Default Sleep Threshold: 0.005
+- Default Bounce Threshold: 2
+- Default Contact Offset: 0.01
+- Default Max Penetration Velocity: 10
+- Adaptive Force: 0.9
+- Adaptive Mass: 0.9
+- Adaptive Velocity: 0.9
+
+## Input Settings
+- Input System Package: New Input System
+- Active Input Handling: Both
+- Update Mode: Fixed Update
+- Fixed Timestep: 0.02
+- Maximum Allowed Timestep: 0.33
+- Time Scale: 1
+- Maximum Particle Timestep: 0.03
+
+## Player Settings
+- Company Name: Eslam Idea
+- Product Name: Nurse Training Simulation
+- Application Identifier: com.eslamidea.nursetraining
+- Bundle Version: 1.0.0
+- Bundle Version Code: 1
+- Scripting Define Symbols: ENABLE_XR_MANAGEMENT;ENABLE_OCULUS_XR
+- API Compatibility Level: .NET Standard 2.1
+- C# Compiler Configuration: Release
+- Allow 'unsafe' Code: Disabled
+- Suppress Common Warnings: Disabled
+- Additional Compiler Arguments: -nowarn:0649
+
+## Memory Management
+- Memory Budget: 4GB
+- Texture Streaming: Enabled
+- Texture Streaming Budget: 512MB
+- Texture Streaming Max Level Reduction: 2
+- Texture Streaming Max File Size: 64MB
+- Texture Streaming Max Unused Time: 300
+- Texture Streaming Max Unused Time: 300
+- Texture Streaming Max Unused Time: 300

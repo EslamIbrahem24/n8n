@@ -1,72 +1,73 @@
-![Banner image](https://user-images.githubusercontent.com/10284570/173569848-c624317f-42b1-45a6-ab09-f0ea3c247648.png)
+# Eslam Idea: Nurse IV Insertion and Communication Training Simulation
 
-# n8n - Secure Workflow Automation for Technical Teams
+A high-fidelity, interactive VR training simulation for Meta Quest 3 that trains hospital nurses on IV insertion procedures, patient communication, and professional conduct.
 
-n8n is a workflow automation platform that gives technical teams the flexibility of code with the speed of no-code. With 400+ integrations, native AI capabilities, and a fair-code license, n8n lets you build powerful automations while maintaining full control over your data and deployments.
+## Project Overview
 
-![n8n.io - Screenshot](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-screenshot-readme.png)
+This Unity-based VR application provides a complete training experience with three main modules:
 
-## Key Capabilities
+1. **Pre-Procedure Preparation (Mixed Reality)** - Workspace setup and patient verification
+2. **IV Insertion Procedure (Full VR)** - Core procedure simulation with conversational AI
+3. **Post-Procedure Documentation (Mixed Reality)** - Procedure documentation and performance review
 
-- **Code When You Need It**: Write JavaScript/Python, add npm packages, or use the visual interface
-- **AI-Native Platform**: Build AI agent workflows based on LangChain with your own data and models
-- **Full Control**: Self-host with our fair-code license or use our [cloud offering](https://app.n8n.cloud/login)
-- **Enterprise-Ready**: Advanced permissions, SSO, and air-gapped deployments
-- **Active Community**: 400+ integrations and 900+ ready-to-use [templates](https://n8n.io/workflows)
+## Features
 
-## Quick Start
+- **Mixed Reality Integration** - Seamless blending of real and virtual environments
+- **Conversational AI** - Dynamic patient responses based on user input
+- **Hand Tracking** - Natural hand interactions without controllers
+- **Haptic Feedback** - Immersive tactile sensations
+- **Performance Analytics** - Comprehensive training assessment
+- **Quest 3 Optimized** - 90Hz performance with URP rendering
 
-Try n8n instantly with [npx](https://docs.n8n.io/hosting/installation/npm/) (requires [Node.js](https://nodejs.org/en/)):
+## Technical Requirements
+
+- Unity 2022.3 LTS or later
+- Meta XR SDK (Oculus Integration)
+- Universal Render Pipeline (URP)
+- Meta Quest 3 device
+- Android Build Support
+
+## Project Structure
 
 ```
-npx n8n
+Assets/
+├── Scripts/           # C# scripts for game logic
+├── Prefabs/          # Reusable 3D objects
+├── Materials/         # URP materials and shaders
+├── Models/           # 3D models and animations
+├── Audio/            # Sound effects and voice lines
+├── Scenes/           # Unity scenes for each module
+├── Settings/         # Project settings and configurations
+└── UI/              # User interface elements
 ```
 
-Or deploy with [Docker](https://docs.n8n.io/hosting/installation/docker/):
+## Setup Instructions
 
-```
-docker volume create n8n_data
-docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n
-```
+1. **Clone/Download** this project
+2. **Open in Unity** 2022.3 LTS or later
+3. **Install Meta XR SDK** via Package Manager
+4. **Switch to URP** in Project Settings
+5. **Configure Build Settings** for Android
+6. **Build APK** for Meta Quest 3
 
-Access the editor at http://localhost:5678
+## Build Process
 
-## Resources
+1. Set target platform to Android
+2. Configure Player Settings for Quest 3
+3. Build APK with all scenes included
+4. Sideload to Quest 3 device
 
-- 📚 [Documentation](https://docs.n8n.io)
-- 🔧 [400+ Integrations](https://n8n.io/integrations)
-- 💡 [Example Workflows](https://n8n.io/workflows)
-- 🤖 [AI & LangChain Guide](https://docs.n8n.io/langchain/)
-- 👥 [Community Forum](https://community.n8n.io)
-- 📖 [Community Tutorials](https://community.n8n.io/c/tutorials/28)
+## Performance Targets
 
-## Support
+- **Frame Rate**: 90Hz stable
+- **Resolution**: Quest 3 native (2064x2208 per eye)
+- **Loading Time**: <5 seconds per module
+- **Memory Usage**: <4GB total
 
-Need help? Our community forum is the place to get support and connect with other users:
-[community.n8n.io](https://community.n8n.io)
+## AI Integration
+
+The simulation uses OpenAI's Whisper for speech-to-text and GPT-4 for dynamic patient responses, creating realistic training scenarios.
 
 ## License
 
-n8n is [fair-code](https://faircode.io) distributed under the [Sustainable Use License](https://github.com/n8n-io/n8n/blob/master/LICENSE.md) and [n8n Enterprise License](https://github.com/n8n-io/n8n/blob/master/LICENSE_EE.md).
-
-- **Source Available**: Always visible source code
-- **Self-Hostable**: Deploy anywhere
-- **Extensible**: Add your own nodes and functionality
-
-[Enterprise licenses](mailto:license@n8n.io) available for additional features and support.
-
-Additional information about the license model can be found in the [docs](https://docs.n8n.io/reference/license/).
-
-## Contributing
-
-Found a bug 🐛 or have a feature idea ✨? Check our [Contributing Guide](https://github.com/n8n-io/n8n/blob/master/CONTRIBUTING.md) to get started.
-
-## Join the Team
-
-Want to shape the future of automation? Check out our [job posts](https://n8n.io/careers) and join our team!
-
-## What does n8n mean?
-
-**Short answer:** It means "nodemation" and is pronounced as n-eight-n.
-
-**Long answer:** "I get that question quite often (more often than I expected) so I decided it is probably best to answer it here. While looking for a good name for the project with a free domain I realized very quickly that all the good ones I could think of were already taken. So, in the end, I chose nodemation. 'node-' in the sense that it uses a Node-View and that it uses Node.js and '-mation' for 'automation' which is what the project is supposed to help with. However, I did not like how long the name was and I could not imagine writing something that long every time in the CLI. That is when I then ended up on 'n8n'." - **Jan Oberhauser, Founder and CEO, n8n.io**
+This project is developed for educational and training purposes.
